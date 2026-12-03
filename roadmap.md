@@ -1,4 +1,8 @@
 - [x] Import the permitted source website and its media.
 - [x] Compare source and preview on desktop and phone.
-- [x] Restore and verify wallet, anchors, tabs, expense entry/deletion, goals, reminders and phone navigation.
-- [x] Record remaining static charts/insights, wallet motion and missing browser persistence in the comparison ledger.
+- [x] Restore wallet, anchors, tabs, expense entry/deletion, goals, reminders and phone navigation.
+- [ ] Audit every navigation item, dashboard control and finance workflow on desktop and phone.
+- [ ] Fix live calculations for charts, category spending and insights.
+- [ ] Persist transactions, budgets, savings goals and bill reminders safely across reloads.
+- [ ] Repair any overflow, overlap or cramped controls without changing the imported design.
+- [ ] Re-test the complete workflows, reload persistence and desktop/phone layouts.
