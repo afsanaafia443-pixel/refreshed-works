@@ -1,0 +1,4 @@
+- [x] Import the permitted source website and its media.
+- [x] Compare source and preview on desktop and phone.
+- [x] Restore and verify wallet, anchors, tabs, expense entry/deletion, goals, reminders and phone navigation.
+- [x] Record remaining static charts/insights, wallet motion and missing browser persistence in the comparison ledger.
