@@ -1,0 +1,4 @@
+- [x] Import the permitted source website and its media.
+- [x] Compare source and preview on desktop and phone.
+- [ ] Restore and verify primary controls and layout differences.
+- [ ] Report any remaining static motion or data behavior.

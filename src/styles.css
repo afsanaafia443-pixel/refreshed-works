@@ -195,3 +195,75 @@
   --color-site-import-muted: var(--site-import-muted);
 }
 /* site-import tokens: end */
+
+@media (max-width: 809.98px) {
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+  #main .framer-uo2udl { display: none; }
+}
+#dashboard[data-active-tab="Transactions"] [data-finance-group]:not([data-finance-group="transactions"]),
+#dashboard[data-active-tab="Goals"] [data-finance-group]:not([data-finance-group="goals"]),
+#dashboard[data-active-tab="Insights"] [data-finance-group]:not([data-finance-group="insights"]) { display: none; }
+#dashboard nav button[aria-pressed="true"] { background: var(--site-import-primary) !important; color: var(--site-import-card) !important; }
+#dashboard nav button[aria-pressed="false"] { background: var(--site-import-card) !important; color: var(--site-import-muted-foreground) !important; }
+button[data-wallet-open] > div:first-child { transition: transform .5s ease; }
+button[data-wallet-open="true"] > div:first-child { transform: translateY(-95px) rotateZ(-3deg); }
+button[data-wallet-open="true"] > div:last-child { transform: rotateY(-125deg) !important; transition: transform .5s ease; }
+.finance-label { font-size: 12px; color: var(--site-import-muted-foreground); }
+.finance-input { width: 100%; min-width: 0; padding: 11px 12px; border: 1px solid var(--site-import-border); border-radius: 8px; background: var(--site-import-background); color: var(--site-import-primary); font: inherit; }
+.finance-button { flex-shrink: 0; padding: 8px 10px; border: 1px solid var(--site-import-border); border-radius: 8px; background: var(--site-import-card); color: var(--site-import-accent); font-size: 11px; cursor: pointer; }
+.finance-transaction { display:flex; align-items:center; gap:12px; padding:15px 0; border-top:1px solid var(--site-import-border); font-size:13px; }
+.finance-note { font-size:12px; font-weight:600; margin:0 0 3px; overflow-wrap:anywhere; }
+.finance-meta { font-size:10px; color:var(--site-import-muted-foreground); margin:0; }
+.finance-goal { padding:20px; border:1px solid var(--site-import-border); border-radius:12px; background:var(--site-import-background); }
+.finance-goal-amount { font-size:23px; font-weight:600; margin:12px 0; }
+.finance-progress { width:100%; height:7px; accent-color:var(--site-import-accent); }
+.finance-bill { padding:17px 0; border-bottom:1px solid var(--site-import-border); }
+@media (prefers-reduced-motion: reduce) { button[data-wallet-open] > div { transition:none !important; } }
