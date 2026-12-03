@@ -1,0 +1,276 @@
+[
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "window",
+    "trigger": "Get Started anchor",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-desktop-top.png",
+      "final-desktop-Transactions.png",
+      "final-desktop-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "window",
+    "trigger": "Explore Features anchor",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-desktop-top.png",
+      "final-desktop-Transactions.png",
+      "final-desktop-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "window",
+    "trigger": "Dashboard tabs",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-desktop-top.png",
+      "final-desktop-Transactions.png",
+      "final-desktop-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "window",
+    "trigger": "Wallet open/close",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-desktop-top.png",
+      "final-desktop-Transactions.png",
+      "final-desktop-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "window",
+    "trigger": "Expense save/read/delete",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-desktop-top.png",
+      "final-desktop-Transactions.png",
+      "final-desktop-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "window",
+    "trigger": "Goal create/contribute",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-desktop-top.png",
+      "final-desktop-Transactions.png",
+      "final-desktop-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "window",
+    "trigger": "Bill reminder expand/add/mark paid",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-desktop-top.png",
+      "final-desktop-Transactions.png",
+      "final-desktop-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "scroll_container": "window",
+    "trigger": "Reset demo",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-desktop-top.png",
+      "final-desktop-Transactions.png",
+      "final-desktop-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "trigger": "Main sections and bottom CTA",
+    "scroll_container": "window",
+    "observed": "Hero, workspace, six feature tiles and closing section visible; screenshot after wheel input",
+    "status": "pass",
+    "artifacts": [
+      "settled-preview-desktop-bottom.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "window",
+    "trigger": "Get Started anchor",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-phone-top.png",
+      "final-phone-Transactions.png",
+      "final-phone-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "window",
+    "trigger": "Explore Features anchor",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-phone-top.png",
+      "final-phone-Transactions.png",
+      "final-phone-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "window",
+    "trigger": "Dashboard tabs",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-phone-top.png",
+      "final-phone-Transactions.png",
+      "final-phone-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "window",
+    "trigger": "Wallet open/close",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-phone-top.png",
+      "final-phone-Transactions.png",
+      "final-phone-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "window",
+    "trigger": "Expense save/read/delete",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-phone-top.png",
+      "final-phone-Transactions.png",
+      "final-phone-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "window",
+    "trigger": "Goal create/contribute",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-phone-top.png",
+      "final-phone-Transactions.png",
+      "final-phone-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "window",
+    "trigger": "Bill reminder expand/add/mark paid",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-phone-top.png",
+      "final-phone-Transactions.png",
+      "final-phone-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "scroll_container": "window",
+    "trigger": "Reset demo",
+    "expected": "Source-observed contents or same-origin anchor destination",
+    "observed": "Verified in preview",
+    "status": "pass",
+    "artifacts": [
+      "final-phone-top.png",
+      "final-phone-Transactions.png",
+      "final-phone-Goals.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "phone",
+    "trigger": "Main sections and bottom CTA",
+    "scroll_container": "window",
+    "observed": "Hero, workspace, six feature tiles and closing section visible; screenshot after wheel input",
+    "status": "pass",
+    "artifacts": [
+      "settled-preview-phone-bottom.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "desktop/phone",
+    "trigger": "Wallet continuous floating/coin motion",
+    "status": "blocked",
+    "observed": "Not fully reproduced or verified in this import; captured charts and insights remain static; edits reset on reload."
+  },
+  {
+    "route": "/",
+    "viewport": "desktop/phone",
+    "trigger": "Live recalculation of category/chart and insight panels",
+    "status": "blocked",
+    "observed": "Not fully reproduced or verified in this import; captured charts and insights remain static; edits reset on reload."
+  },
+  {
+    "route": "/",
+    "viewport": "desktop/phone",
+    "trigger": "Browser data persistence",
+    "status": "blocked",
+    "observed": "Not fully reproduced or verified in this import; captured charts and insights remain static; edits reset on reload."
+  },
+  {
+    "route": "/",
+    "viewport": "desktop/phone",
+    "trigger": "CSV and start-empty verification",
+    "status": "blocked",
+    "observed": "Not fully reproduced or verified in this import; captured charts and insights remain static; edits reset on reload."
+  }
+]
