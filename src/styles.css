@@ -201,7 +201,7 @@
 }
 #dashboard[data-active-tab="Transactions"] [data-finance-group]:not([data-finance-group="transactions"]),
 #dashboard[data-active-tab="Goals"] [data-finance-group]:not([data-finance-group="goals"]),
-#dashboard[data-active-tab="Insights"] [data-finance-group]:not([data-finance-group="insights"]) { display: none; }
+#dashboard[data-active-tab="Insights"] [data-finance-group]:not([data-finance-group="insights"]) { display: none !important; }
 #dashboard nav button[aria-pressed="true"] { background: var(--site-import-primary) !important; color: var(--site-import-card) !important; }
 #dashboard nav button[aria-pressed="false"] { background: var(--site-import-card) !important; color: var(--site-import-muted-foreground) !important; }
 button[data-wallet-open] > div:first-child { transition: transform .5s ease; }
@@ -218,3 +218,5 @@ button[data-wallet-open="true"] > div:last-child { transform: rotateY(-125deg) !
 .finance-progress { width:100%; height:7px; accent-color:var(--site-import-accent); }
 .finance-bill { padding:17px 0; border-bottom:1px solid var(--site-import-border); }
 @media (prefers-reduced-motion: reduce) { button[data-wallet-open] > div { transition:none !important; } }
+
+#__framer-editorbar-container, #__framer-badge-container { display: none !important; }

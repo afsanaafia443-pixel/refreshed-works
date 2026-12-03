@@ -1,0 +1,863 @@
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+source desktop buttons ['HISABBONDHUA brighter financial future.HISABBONDHU', 'Overview', 'Transactions', 'Goals', 'Insights', 'Reset demo', 'Start empty', 'Mark paid', 'Mark paid', 'Mark paid', 'Add Expense', 'Add Income', 'Food', 'Living', 'Transport', 'Shopping', 'Save Expense', 'Export CSV', 'All transactions', 'Expenses', 'Income', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Add', 'Add', 'Create goal'] inputs [{'tag': 'INPUT', 'type': 'month', 'placeholder': '', 'aria': 'Selected month'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': '', 'aria': 'Monthly budget'}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'Bill name', 'aria': 'Bill name'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Amount (৳)', 'aria': 'Bill amount'}, {'tag': 'INPUT', 'type': 'date', 'placeholder': '', 'aria': 'Bill due date'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': '0.00', 'aria': None}, {'tag': 'INPUT', 'type': 'date', 'placeholder': '', 'aria': None}, {'tag': 'SELECT', 'type': 'select-one', 'placeholder': None, 'aria': None}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'What was it for?', 'aria': None}, {'tag': 'INPUT', 'type': 'search', 'placeholder': 'Search transactions…', 'aria': 'Search transactions'}, {'tag': 'SELECT', 'type': 'select-one', 'placeholder': None, 'aria': 'Filter by category'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Add savings (৳)', 'aria': 'Contribution to Emergency fund'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Add savings (৳)', 'aria': 'Contribution to Cox’s Bazar getaway'}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'A new goal, a new possibility', 'aria': 'Goal name'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Target (৳)', 'aria': 'Goal target amount'}]
+source desktop transaction text LESS GUESSWORK. MORE CONTROL.
+
+Your money, beautifully in focus.
+
+LIVE WORKSPACE · LOCAL DEMO
+
+HISABBONDHU / WORKSPACE
+Your financial space
+
+A little clarity. A lot more possibility.
+
+DEMO MODE
+Overview
+Transactions
+Goals
+Insights
+Month
+
+Explore realistic BDT sample data. Add expenses and watch your numbers change.
+
+Reset demo
+Start empty
+
+Total Income
+
+৳85,000
+
+Income received this month
+
+Total Expenses
+
+৳52,450
+
+8 expenses this month
+
+Remaining Balance
+
+৳32,550
+
+Income minus expenses
+
+A little entry. A clearer picture.
+
+Log it now. Thank yourself later.
+
+Add Expense
+Add Income
+Amount (৳)
+Date
+Category
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Food
+Living
+Transport
+Shopping
+Note (optional)
+Save Expense
+Your money story
+
+10 transactions · selected month
+
+Export CSV
+All categories
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Salary
+Freelance
+All transactions
+Expenses
+Income
+
+Medicine & checkup
+
+Health · 2 Dec
+
+−৳3,200
+Delete
+
+Winter essentials · Aarong
+
+Shopping · 2 Dec
+
+−৳4,800
+Delete
+
+Monthly commute · CNG & Pathao
+
+Transport · 2 Dec
+
+−৳6,000
+Delete
+
+Shwapno · weekly groceries
+
+Food & groceries · 2 Dec
+
+−৳5,450
+Delete
+
+Design project payment · bKash
+
+Freelance · 2 Dec
+
++৳20,000
+Delete
+
+Mobile & internet recharge
+
+Utilities · 2 Dec
+
+−৳1,500
+Delete
+
+Family weekend
+
+Entertainment · 1 Dec
+
+−৳2,500
+Delete
+
+Family groceries · local bazar
+
+Food & groceries · 1 Dec
+
+−৳7,000
+Delete
+
+Dhanmondi apartment rent
+
+Living & rent · 1 Dec
+
+−৳22,000
+Delete
+
+December salary · BRAC Bank
+
+Salary · 1 Dec
+
++৳65,000
+Delete
+আয় বুঝে ব্যয় করো · A friend for every taka.
+Saved on this browser only · Export regularly
+source desktop wallet buttons [{'label': 'Close golden wallet', 'pressed': 'true'}]
+source phone buttons ['HISABBONDHUA brighter financial future.HISABBONDHU', 'Overview', 'Transactions', 'Goals', 'Insights', 'Reset demo', 'Start empty', 'Mark paid', 'Mark paid', 'Mark paid', 'Add Expense', 'Add Income', 'Food', 'Living', 'Transport', 'Shopping', 'Save Expense', 'Export CSV', 'All transactions', 'Expenses', 'Income', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Add', 'Add', 'Create goal'] inputs [{'tag': 'INPUT', 'type': 'month', 'placeholder': '', 'aria': 'Selected month'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': '', 'aria': 'Monthly budget'}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'Bill name', 'aria': 'Bill name'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Amount (৳)', 'aria': 'Bill amount'}, {'tag': 'INPUT', 'type': 'date', 'placeholder': '', 'aria': 'Bill due date'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': '0.00', 'aria': None}, {'tag': 'INPUT', 'type': 'date', 'placeholder': '', 'aria': None}, {'tag': 'SELECT', 'type': 'select-one', 'placeholder': None, 'aria': None}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'What was it for?', 'aria': None}, {'tag': 'INPUT', 'type': 'search', 'placeholder': 'Search transactions…', 'aria': 'Search transactions'}, {'tag': 'SELECT', 'type': 'select-one', 'placeholder': None, 'aria': 'Filter by category'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Add savings (৳)', 'aria': 'Contribution to Emergency fund'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Add savings (৳)', 'aria': 'Contribution to Cox’s Bazar getaway'}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'A new goal, a new possibility', 'aria': 'Goal name'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Target (৳)', 'aria': 'Goal target amount'}]
+source phone transaction text LESS GUESSWORK. MORE CONTROL.
+
+Your money, beautifully in focus.
+
+LIVE WORKSPACE · LOCAL DEMO
+
+HISABBONDHU / WORKSPACE
+Your financial space
+
+A little clarity. A lot more possibility.
+
+DEMO MODE
+Overview
+Transactions
+Goals
+Insights
+Month
+
+Explore realistic BDT sample data. Add expenses and watch your numbers change.
+
+Reset demo
+Start empty
+
+Total Income
+
+৳85,000
+
+Income received this month
+
+Total Expenses
+
+৳52,450
+
+8 expenses this month
+
+Remaining Balance
+
+৳32,550
+
+Income minus expenses
+
+A little entry. A clearer picture.
+
+Log it now. Thank yourself later.
+
+Add Expense
+Add Income
+Amount (৳)
+Date
+Category
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Food
+Living
+Transport
+Shopping
+Note (optional)
+Save Expense
+Your money story
+
+10 transactions · selected month
+
+Export CSV
+All categories
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Salary
+Freelance
+All transactions
+Expenses
+Income
+
+Medicine & checkup
+
+Health · 2 Dec
+
+−৳3,200
+Delete
+
+Winter essentials · Aarong
+
+Shopping · 2 Dec
+
+−৳4,800
+Delete
+
+Monthly commute · CNG & Pathao
+
+Transport · 2 Dec
+
+−৳6,000
+Delete
+
+Shwapno · weekly groceries
+
+Food & groceries · 2 Dec
+
+−৳5,450
+Delete
+
+Design project payment · bKash
+
+Freelance · 2 Dec
+
++৳20,000
+Delete
+
+Mobile & internet recharge
+
+Utilities · 2 Dec
+
+−৳1,500
+Delete
+
+Family weekend
+
+Entertainment · 1 Dec
+
+−৳2,500
+Delete
+
+Family groceries · local bazar
+
+Food & groceries · 1 Dec
+
+−৳7,000
+Delete
+
+Dhanmondi apartment rent
+
+Living & rent · 1 Dec
+
+−৳22,000
+Delete
+
+December salary · BRAC Bank
+
+Salary · 1 Dec
+
++৳65,000
+Delete
+আয় বুঝে ব্যয় করো · A friend for every taka.
+Saved on this browser only · Export regularly
+source phone wallet buttons [{'label': 'Close golden wallet', 'pressed': 'true'}]
+preview desktop buttons ['HISABBONDHUA brighter financial future.HISABBONDHU', 'Overview', 'Transactions', 'Goals', 'Insights', 'Reset demo', 'Start empty', 'Mark paid', 'Mark paid', 'Mark paid', 'Add Expense', 'Add Income', 'Food', 'Living', 'Transport', 'Shopping', 'Save Expense', 'Export CSV', 'All transactions', 'Expenses', 'Income', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Add', 'Add', 'Create goal', ''] inputs [{'tag': 'INPUT', 'type': 'month', 'placeholder': '', 'aria': 'Selected month'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': '', 'aria': 'Monthly budget'}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'Bill name', 'aria': 'Bill name'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Amount (৳)', 'aria': 'Bill amount'}, {'tag': 'INPUT', 'type': 'date', 'placeholder': '', 'aria': 'Bill due date'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': '0.00', 'aria': None}, {'tag': 'INPUT', 'type': 'date', 'placeholder': '', 'aria': None}, {'tag': 'SELECT', 'type': 'select-one', 'placeholder': None, 'aria': None}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'What was it for?', 'aria': None}, {'tag': 'INPUT', 'type': 'search', 'placeholder': 'Search transactions…', 'aria': 'Search transactions'}, {'tag': 'SELECT', 'type': 'select-one', 'placeholder': None, 'aria': 'Filter by category'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Add savings (৳)', 'aria': 'Contribution to Emergency fund'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Add savings (৳)', 'aria': 'Contribution to Cox’s Bazar getaway'}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'A new goal, a new possibility', 'aria': 'Goal name'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Target (৳)', 'aria': 'Goal target amount'}]
+preview desktop transaction text LESS GUESSWORK. MORE CONTROL.
+
+Your money, beautifully in focus.
+
+LIVE WORKSPACE · LOCAL DEMO
+
+HISABBONDHU / WORKSPACE
+Your financial space
+
+A little clarity. A lot more possibility.
+
+DEMO MODE
+Overview
+Transactions
+Goals
+Insights
+Month
+
+Explore realistic BDT sample data. Add expenses and watch your numbers change.
+
+Reset demo
+Start empty
+
+Total Income
+
+৳85,000
+
+Income received this month
+
+Total Expenses
+
+৳52,450
+
+8 expenses this month
+
+Remaining Balance
+
+৳32,550
+
+Income minus expenses
+
+Money in. Money out.
+
+July–December 2026 · illustrative history + live December
+
+● Income ● Expenses
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+A budget that has your back.
+
+Monthly expense limit · selected month
+
+Budget (৳)
+৳52,450 spent
+87%
+
+Approaching your limit. ৳7,550 left this month.
+
+Where it goes
+
+Your spending by category
+
+Living & rent
+৳22,000
+Food & groceries
+৳12,450
+Transport
+৳6,000
+Shopping
+৳4,800
+Health
+৳3,200
+Entertainment
+৳2,500
+Utilities
+৳1,500
+Never miss a little detail.
+
+Bill reminders · manual tracking, not automatic payments
+
+DESCO electricity
+
+Due 5 Dec · ৳2,400
+
+Mark paid
+Broadband internet
+
+Due 7 Dec · ৳1,200
+
+Mark paid
+Credit card payment
+
+Due 10 Dec · ৳4,500
+
+Mark paid
+Add a bill reminder
+A little entry. A clearer picture.
+
+Log it now. Thank yourself later.
+
+Add Expense
+Add Income
+Amount (৳)
+Date
+Category
+Food & groceries
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Food
+Living
+Transport
+Shopping
+Note (optional)
+Save Expense
+Your money story
+
+10 transactions · selected month
+
+Export CSV
+All categories
+All categories
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Salary
+Freelance
+All categories
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Salary
+Freelance
+All transactions
+Expenses
+Income
+
+Medicine & checkup
+
+Health · 2 Dec
+
+−৳3,200
+Delete
+
+Winter essentials · Aarong
+
+Shopping · 2 Dec
+
+−৳4,800
+Delete
+
+Monthly commute · CNG & Pathao
+
+Transport · 2 Dec
+
+−৳6,000
+Delete
+
+Shwapno · weekly groceries
+
+Food & groceries · 2 Dec
+
+−৳5,450
+Delete
+
+Design project payment · bKash
+
+Freelance · 2 Dec
+
++৳20,000
+Delete
+
+Mobile & internet recharge
+
+Utilities · 2 Dec
+
+−৳1,500
+Delete
+
+Family weekend
+
+Entertainment · 1 Dec
+
+−৳2,500
+Delete
+
+Family groceries · local bazar
+
+Food & groceries · 1 Dec
+
+−৳7,000
+Delete
+
+Dhanmondi apartment rent
+
+Living & rent · 1 Dec
+
+−৳22,000
+Delete
+
+December salary · BRAC Bank
+
+Salary · 1 Dec
+
++৳65,000
+Delete
+Make room for your next big thing.
+
+Savings goals · contributions are earmarked amounts, not additional expenses.
+
+0 goals achieved
+Emergency fund
+70%
+
+৳42,000 of ৳60,000
+
+Add
+Cox’s Bazar getaway
+50%
+
+৳12,500 of ৳25,000
+
+Add
+Create goal
+
+YOUR MONEY, A LITTLE WISER
+
+Small changes. Meaningful savings.
+
+Personalized, rule-based demo insights · not financial advice
+
+01 · Your biggest spending area
+
+Living & rent makes up 42% of expenses. Try reducing it by 10% to free up ৳2,200.
+
+02 · Give your balance a purpose
+
+You have ৳32,550 left this month. Earmark ৳6,510 for your emergency fund.
+
+03 · Your budget needs a little attention
+
+You’ve used 87% of your budget. You have ৳7,550 left to spend.
+
+আয় বুঝে ব্যয় করো · A friend for every taka.
+Saved on this browser only · Export regularly
+preview desktop wallet buttons [{'label': 'Open golden wallet', 'pressed': 'false'}]
+preview phone buttons ['HISABBONDHUA brighter financial future.HISABBONDHU', 'Overview', 'Transactions', 'Goals', 'Insights', 'Reset demo', 'Start empty', 'Mark paid', 'Mark paid', 'Mark paid', 'Add Expense', 'Add Income', 'Food', 'Living', 'Transport', 'Shopping', 'Save Expense', 'Export CSV', 'All transactions', 'Expenses', 'Income', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Delete', 'Add', 'Add', 'Create goal', ''] inputs [{'tag': 'INPUT', 'type': 'month', 'placeholder': '', 'aria': 'Selected month'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': '', 'aria': 'Monthly budget'}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'Bill name', 'aria': 'Bill name'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Amount (৳)', 'aria': 'Bill amount'}, {'tag': 'INPUT', 'type': 'date', 'placeholder': '', 'aria': 'Bill due date'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': '0.00', 'aria': None}, {'tag': 'INPUT', 'type': 'date', 'placeholder': '', 'aria': None}, {'tag': 'SELECT', 'type': 'select-one', 'placeholder': None, 'aria': None}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'What was it for?', 'aria': None}, {'tag': 'INPUT', 'type': 'search', 'placeholder': 'Search transactions…', 'aria': 'Search transactions'}, {'tag': 'SELECT', 'type': 'select-one', 'placeholder': None, 'aria': 'Filter by category'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Add savings (৳)', 'aria': 'Contribution to Emergency fund'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Add savings (৳)', 'aria': 'Contribution to Cox’s Bazar getaway'}, {'tag': 'INPUT', 'type': 'text', 'placeholder': 'A new goal, a new possibility', 'aria': 'Goal name'}, {'tag': 'INPUT', 'type': 'number', 'placeholder': 'Target (৳)', 'aria': 'Goal target amount'}]
+preview phone transaction text LESS GUESSWORK. MORE CONTROL.
+
+Your money, beautifully in focus.
+
+LIVE WORKSPACE · LOCAL DEMO
+
+HISABBONDHU / WORKSPACE
+Your financial space
+
+A little clarity. A lot more possibility.
+
+DEMO MODE
+Overview
+Transactions
+Goals
+Insights
+Month
+
+Explore realistic BDT sample data. Add expenses and watch your numbers change.
+
+Reset demo
+Start empty
+
+Total Income
+
+৳85,000
+
+Income received this month
+
+Total Expenses
+
+৳52,450
+
+8 expenses this month
+
+Remaining Balance
+
+৳32,550
+
+Income minus expenses
+
+Money in. Money out.
+
+July–December 2026 · illustrative history + live December
+
+● Income ● Expenses
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+A budget that has your back.
+
+Monthly expense limit · selected month
+
+Budget (৳)
+৳52,450 spent
+87%
+
+Approaching your limit. ৳7,550 left this month.
+
+Where it goes
+
+Your spending by category
+
+Living & rent
+৳22,000
+Food & groceries
+৳12,450
+Transport
+৳6,000
+Shopping
+৳4,800
+Health
+৳3,200
+Entertainment
+৳2,500
+Utilities
+৳1,500
+Never miss a little detail.
+
+Bill reminders · manual tracking, not automatic payments
+
+DESCO electricity
+
+Due 5 Dec · ৳2,400
+
+Mark paid
+Broadband internet
+
+Due 7 Dec · ৳1,200
+
+Mark paid
+Credit card payment
+
+Due 10 Dec · ৳4,500
+
+Mark paid
+Add a bill reminder
+A little entry. A clearer picture.
+
+Log it now. Thank yourself later.
+
+Add Expense
+Add Income
+Amount (৳)
+Date
+Category
+Food & groceries
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Food
+Living
+Transport
+Shopping
+Note (optional)
+Save Expense
+Your money story
+
+10 transactions · selected month
+
+Export CSV
+All categories
+All categories
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Salary
+Freelance
+All categories
+Food & groceries
+Living & rent
+Transport
+Shopping
+Health
+Entertainment
+Utilities
+Other
+Salary
+Freelance
+All transactions
+Expenses
+Income
+
+Medicine & checkup
+
+Health · 2 Dec
+
+−৳3,200
+Delete
+
+Winter essentials · Aarong
+
+Shopping · 2 Dec
+
+−৳4,800
+Delete
+
+Monthly commute · CNG & Pathao
+
+Transport · 2 Dec
+
+−৳6,000
+Delete
+
+Shwapno · weekly groceries
+
+Food & groceries · 2 Dec
+
+−৳5,450
+Delete
+
+Design project payment · bKash
+
+Freelance · 2 Dec
+
++৳20,000
+Delete
+
+Mobile & internet recharge
+
+Utilities · 2 Dec
+
+−৳1,500
+Delete
+
+Family weekend
+
+Entertainment · 1 Dec
+
+−৳2,500
+Delete
+
+Family groceries · local bazar
+
+Food & groceries · 1 Dec
+
+−৳7,000
+Delete
+
+Dhanmondi apartment rent
+
+Living & rent · 1 Dec
+
+−৳22,000
+Delete
+
+December salary · BRAC Bank
+
+Salary · 1 Dec
+
++৳65,000
+Delete
+Make room for your next big thing.
+
+Savings goals · contributions are earmarked amounts, not additional expenses.
+
+0 goals achieved
+Emergency fund
+70%
+
+৳42,000 of ৳60,000
+
+Add
+Cox’s Bazar getaway
+50%
+
+৳12,500 of ৳25,000
+
+Add
+Create goal
+
+YOUR MONEY, A LITTLE WISER
+
+Small changes. Meaningful savings.
+
+Personalized, rule-based demo insights · not financial advice
+
+01 · Your biggest spending area
+
+Living & rent makes up 42% of expenses. Try reducing it by 10% to free up ৳2,200.
+
+02 · Give your balance a purpose
+
+You have ৳32,550 left this month. Earmark ৳6,510 for your emergency fund.
+
+03 · Your budget needs a little attention
+
+You’ve used 87% of your budget. You have ৳7,550 left to spend.
+
+আয় বুঝে ব্যয় করো · A friend for every taka.
+Saved on this browser only · Export regularly
+preview phone wallet buttons [{'label': 'Open golden wallet', 'pressed': 'false'}]
